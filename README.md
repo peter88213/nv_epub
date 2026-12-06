@@ -1,12 +1,10 @@
-[![Download the latest release](docs/img/download-button.png)](https://github.com/peter88213/nv_epub/raw/main/dist/nv_epub_v5.1.2.pyz)
-[![Changelog](docs/img/changelog-button.png)](docs/changelog.md)
-[![News/Feedback](docs/img/news-button.png)](https://github.com/peter88213/novelibre/discussions)
-[![Online help](docs/img/help-button.png)](https://peter88213.github.io/nvhelp-en/nv_epub/)
+[Home](https://peter88213.github.io/novelibre-en/) > nv_epub plugin
+
+---
 
 
-# ![EPUB](icons/nv_epub.png) nv_epub
 
-The [novelibre](https://github.com/peter88213/novelibre/) Python program helps authors organize novels.  
+The [novelibre](https://peter88213.github.io/novelibre-en/) Python program helps authors organize novels.  
 
 *nv_epub* is a plugin providing an EPUB exporter. 
 
@@ -28,7 +26,7 @@ The [novelibre](https://github.com/peter88213/novelibre/) Python program helps a
 
 ## Requirements
 
-- [novelibre](https://github.com/peter88213/novelibre/) version 5.63+
+- [novelibre](https://peter88213.github.io/novelibre-en/) version 5.63+
 
 ## Download and install
 
@@ -39,7 +37,8 @@ Download the latest release [nv_epub_v5.1.2.pyz](https://github.com/peter88213/n
 - Launch *nv_epub_v5.1.2.pyz* by double-clicking (Windows desktop),
 - or execute `python nv_epub_v5.1.2.pyz` (Windows), resp. `python3 nv_epub_v5.1.2.pyz` (Linux) on the command line.
 
-> [!IMPORTANT]
+> **Important**
+>
 > Many web browsers recognize the download as an executable file and offer to open it immediately. 
 > This starts the installation under Windows.
 > 
