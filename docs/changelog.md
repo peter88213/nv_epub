@@ -11,6 +11,7 @@
 - Refactored the code
 
 API: 5.63
+
 Based on novelibre 5.63.2
 
 
@@ -19,6 +20,7 @@ Based on novelibre 5.63.2
 - Checking the DTD version supported by novelibre.
 
 API: 5.53
+
 Based on novelibre 5.55.16
 
 
@@ -27,6 +29,7 @@ Based on novelibre 5.55.16
 - Changed the help URL, providing German help as well.
 
 API: 5.53
+
 Based on novelibre 5.54.2
 
 
@@ -36,6 +39,7 @@ Based on novelibre 5.54.2
 - Ensuring that text with strong emphasis is all-caps, if specified by CSS.
 
 API: 5.53
+
 Based on novelibre 5.53.4
 
 
@@ -44,6 +48,7 @@ Based on novelibre 5.53.4
 - Showing the part/chapter hierarchy in the table of contents.
 
 API: 5.53
+
 Based on novelibre 5.53.4
 
 
@@ -52,6 +57,7 @@ Based on novelibre 5.53.4
 Official release.
 
 API: 5.53
+
 Based on novelibre 5.53.4
 
 
@@ -60,6 +66,7 @@ Based on novelibre 5.53.4
 - Generating e-book file names according to Calibre standard.
 
 API: 5.53
+
 Based on novelibre 5.53.4
 
 
@@ -69,6 +76,7 @@ Based on novelibre 5.53.4
 - Including a cover image, if any.
 
 API: 5.53
+
 Based on novelibre 5.53.4
 
 
@@ -78,6 +86,7 @@ Based on novelibre 5.53.4
 - Removed unused styles from the css stylesheet.
 
 API: 5.53
+
 Based on novelibre 5.53.2
 
 
@@ -87,6 +96,7 @@ Based on novelibre 5.53.2
 - Moved the default css code to an Epub mixin class with a write method. 
 
 API: 5.53
+
 Based on novelibre 5.53.2
 
 
@@ -95,6 +105,7 @@ Based on novelibre 5.53.2
 - Replaced debugging code.
 
 API: 5.53
+
 Based on novelibre 5.53.1
 
 
@@ -110,6 +121,7 @@ Exported EPUB e-books pass the EPUB 2.0.1 validation.
 - Displaying an "EPUB" icon on the menu entries.
 
 API: 5.53
+
 Based on novelibre 5.53.1
 
 
@@ -119,6 +131,7 @@ Based on novelibre 5.53.1
   The created e-books are now accepted by the *Tolino* reader. 
 
 API: 5.53
+
 Based on novelibre 5.53.1
 
 
@@ -128,6 +141,7 @@ Based on novelibre 5.53.1
 - Refactored the `NovxToXhtml` parser. 
 
 API: 5.53
+
 Based on novelibre 5.53.1
 
 
@@ -136,6 +150,7 @@ Based on novelibre 5.53.1
 - Providing online help.
 
 API: 5.53
+
 Based on novelibre 5.53.0
 
 
@@ -144,5 +159,6 @@ Based on novelibre 5.53.0
 - Creating e-books that can be read with the Calibre eReader.
 
 API: 5.53
+
 Based on novelibre 5.53.0
 
